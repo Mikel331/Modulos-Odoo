@@ -1,0 +1,18 @@
+<odoo>
+    <record id="view_partner_form_game" model="ir.ui.view">
+        <field name="name">res.partner.form.game</field>
+        <field name="model">res.partner</field>
+        <field name="inherit_id" ref="contacts.view_partner_form"/>
+        <field name="arch" type="xml">
+            <sheet position="inside">
+                <group string="Game Info">
+                    <field name="nickname"/>
+                    <field name="avatar"/>
+                    <field name="nivel"/>
+                    <field name="puntos"/>
+                    <field name="logros"/>
+                </group>
+            </sheet>
+        </field>
+    </record>
+</odoo>
